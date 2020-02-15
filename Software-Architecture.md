@@ -1,0 +1,1 @@
+architecture for lyth app
